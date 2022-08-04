@@ -1,18 +1,18 @@
-# Timing Points
+# Timing
 
 本条目介绍有关 DyNode 中 Timing 与 Timing Points 等概念。
 
-## Timing
+## Timing Point
 
-Timing 包括了一首曲目的 offset, BPM 与节拍等信息。
+Timing Point 包括了一首曲目的 offset, BPM 与节拍等信息。
 
-* offset: Timing 第一拍的偏置值，以毫秒为单位。通俗来讲，若某一 Timing 的 offset 为 100，则该 Timing 的第一拍将出现在歌曲开始播放后的 100ms 上。
+* offset: Timing Point 第一拍的偏置值，以毫秒为单位。通俗来讲，若某一 Timing Point 的 offset 为 100，则该 Timing 的第一拍将出现在歌曲开始播放后的 100ms 上。
 * [BPM](https://zh.m.wikipedia.org/zh-hans/%E9%80%9F%E5%BA%A6_(%E9%9F%B3%E6%A8%82)#%E9%87%8F%E5%BA%A6%E9%9F%B3%E6%A8%82%E9%80%9F%E5%BA%A6): Beats Per Minute, 即每分钟节拍数，用于度量音乐的快慢。
 * [节拍](https://zh.m.wikipedia.org/zh-hans/%E8%8A%82%E6%8B%8D) (meter): 指音乐拍子的出现模式。常见如 4/4 拍（四分音符为一拍，一小节四拍），3/4 拍（四分音符为一拍，一小节三拍，也即三拍子）等。此处的节拍为一整数 `x`，表示 `x/4` 拍。
 
-一首曲目中可能包含多个不同的 Timing ，使用 Timing Points 即可分割曲目中不同时间段的不同 Timing ，以更方便地制作变节拍或变 BPM 的曲目。
+一首曲目中可能包含多个不同的 BPM 与节拍数，使用 Timing Points 即可分割曲目中不同时间段的不同 BPM ，以更方便地制作变节拍或变 BPM 的曲目。
 
-编辑器中的纵向网格（节拍线）将以设定的 Timing Points 为基准。
+编辑器中的纵向网格（节拍线）将以设定的 Timing 为基准。
 
 ## 从 Osu File 中导入 Timing Points
 
