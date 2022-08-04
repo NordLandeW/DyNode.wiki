@@ -1,4 +1,4 @@
-# 快捷键 Shortcuts
+# Shortcuts
 
 本页面包含了 DyNode 中所有的常用快捷键与操作方式。
 
