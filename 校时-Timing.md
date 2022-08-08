@@ -16,7 +16,7 @@ Timing Point 包括了一首曲目的 offset, BPM 与节拍等信息。
 
 ## 从 Osu File 中导入 Timing Points
 
-DyNode 支持从 [osu file format v14](https://osu.ppy.sh/wiki/zh/Client/File_formats/Osu_%28file_format%29) (.osu) 格式的文件中直接导入 Timing Points 信息。
+DyNode 支持从 [osu file format v14](https://osu.ppy.sh/wiki/zh/Client/File_formats/Osu_%28file_format%29) (.osu) 格式的文件中直接导入 Timing Points 信息。这意味着你可以使用 osu! 或 osu!lazer 提供的官方谱面编辑器进行校时。
 
 目前从 .osu 文件中导入的 Timing Points 存在一定时间的提前。对于大多数谱面来说对所有 Timing Points 和物件添加 64ms 的延迟会使 Timing 更加契合 DyNode 的谱面播放 ，因此我们建议在从 .osu 中导入 Timing Points 时添加此默认延迟。若添加延迟后 Timing 仍不理想，则可以进行手动的整体 Offset 调整。
 
