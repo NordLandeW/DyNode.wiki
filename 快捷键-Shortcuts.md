@@ -14,7 +14,7 @@
 |          `Ctrl`           |              微调音符宽度（放置音符时）               |
 |         `C` / `V`         |                     调整节拍细分                      |
 |          `1`~`5`          |  调整编辑模式：Note / Chain / Hold / Edit / Playback  |
-|         `Ctrl+Y`          |              切换侧面类型：MULTI / MIXER              |
+|         `Ctrl+F`          |              切换侧面类型：MULTI / MIXER              |
 |            `Z`            |               切换纵向（时间）网格吸附                |
 |            `X`            |               切换横向（位置）网格吸附                |
 |           `UP`            |            切换编辑侧：DOWN / LEFT / RIGHT            |
@@ -29,6 +29,8 @@
 |            `M`            |                   镜像选中/粘贴音符                   |
 |           `Esc`           |                     退出粘贴模式                      |
 |  `Delete` / `Backspace`   |                       删除音符                        |
+|         `Ctrl+Z`          |                       撤销操作                        |
+|         `Ctrl+Y`          |                       还原操作                        |
 |        `鼠标中键`         |                   显示谱面统计数据                    |
 |        `Ctrl+O/P`         |                     调整谱面难度                      |
 |         `Ctrl+T`          |                     设置谱面标题                      |
