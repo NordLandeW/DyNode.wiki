@@ -29,6 +29,9 @@
 |            `M`            |                   镜像选中/粘贴音符                   |
 |           `Esc`           |                     退出粘贴模式                      |
 |  `Delete` / `Backspace`   |                       删除音符                        |
+|            `T`            |     复制最后一个 Timing Point 到选定音符的时间处      |
+|            `Y`            |               添加自定义的 Timing Point               |
+|       `Ctrl+Delete`       |         删除选中 Note 所处时间的 Timing Point         |
 |         `Ctrl+Z`          |                       撤销操作                        |
 |         `Ctrl+Y`          |                       还原操作                        |
 |        `鼠标中键`         |                   显示谱面统计数据                    |
