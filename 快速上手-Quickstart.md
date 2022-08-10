@@ -48,7 +48,7 @@ DyNode 提供从 Dynamaker 直接导入谱面的方式。
 
 ### 将从 Dynamaker 中导入的谱面进行校时
 
-注：DyNode 暂时无法处理 Dynamaker Modified 谱面中的多 BPM 信息。
+**注：DyNode 暂时无法处理 Dynamaker Modified 谱面中的变 BPM 信息。**
 
 校时在 DyNode 中是与 Dynamaker 中的 Bar 存在差异的概念。详见 Wiki 中的 “校时” 页面。
 
