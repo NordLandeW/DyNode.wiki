@@ -64,7 +64,7 @@ DyNode 提供从 Dynamaker 直接导入谱面的方式。
 
 以笔者之前制作的古早谱面为例，正确对齐节拍线的界面应当如下（此时节拍细分默认为 1/4）：
 
-![哒哒☆ 恭喜你正确对齐节拍线了呢~](https://user-images.githubusercontent.com/31349569/183865241-ef5d29a6-6b6b-4c5d-bb42-47f9106a5d10.png)
+![哒哒☆ 恭喜你正确对齐节拍线了呢~](https://user-images.githubusercontent.com/31349569/183874896-c247e938-b8db-4afa-b95c-453a6d9027a4.png)
 
 ## 完全新手？
 
