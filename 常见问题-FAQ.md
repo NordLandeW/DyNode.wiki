@@ -37,4 +37,4 @@ A: 你可能开了 G-SYNC 等 VBR 技术。你可以在运行一次 DyNode 后�
 -----------
 Q: 我想关闭自动更新提示
 
-A: 编辑程序目录下的 config.json，将其中 autoupdate 一项改为 0。
+A: 编辑程序目录下的 config.json，将其中 autoupdate 一项改为 0。只是并不建议这么做。
