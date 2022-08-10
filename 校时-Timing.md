@@ -20,7 +20,7 @@ DyNode 支持从 [osu file format v14](https://osu.ppy.sh/wiki/zh/Client/File_fo
 
 目前从 .osu 文件中导入的 Timing Points 存在一定时间的提前。对于大多数谱面来说对所有 Timing Points 和物件添加 64ms 的延迟会使 Timing 更加契合 DyNode 的谱面播放 ，因此我们建议在从 .osu 中导入 Timing Points 时添加此默认延迟。若添加延迟后 Timing 仍不理想，则可以进行手动的整体 Offset 调整。
 
-## Dynamaker 的 Bar 与 Bar Per Minutes 去哪了？
+## Dynamaker 的 Bar 与 Bar Per Minute 去哪了？
 
 Dynamaker 中引入 Bar 的概念便于在 Dynamaker 中以固定的节拍线格式或文本方式进行直接编辑，而实际上谱面的播放仍旧基于时间逻辑。DyNode 提供了更加灵活的节拍线与可变 BPM 设置，因此弃用了 Bar 相关的概念，将所有编辑与播放过程全部基于时间与 BPM (Beats Per Minute) 逻辑。
 
