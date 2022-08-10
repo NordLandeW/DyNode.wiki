@@ -82,7 +82,7 @@ DyNode 提供从 Dynamaker 直接导入谱面的方式。
 
 你也可以无需通过 Dynamaker 进行谱面的创建。此时你需要手动配置 Timing Points 与所有的谱面信息。如果你通过 osu! 或 osu!lazer 等编辑器对谱面进行校时并无需配合 Dynamaker 使用，则推荐使用这种方式来进行谱面编辑。详见 [校时](https://github.com/NagaseIori/DyNode/wiki/%E6%A0%A1%E6%97%B6-Timing#%E4%BB%8E-osu-file-%E4%B8%AD%E5%AF%BC%E5%85%A5-timing-points) 页面。
 
-如果你有更多的问题，可以查看 [FAQ](https://github.com/NagaseIori/DyNode/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98-FAQ) 页面。
+如果你有更多的问题，例如高刷屏跑不满的问题，可以查看 [FAQ](https://github.com/NagaseIori/DyNode/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98-FAQ) 页面。事实上我建议 DyNode 使用高帧率运行，因为我就是按着高帧率来调试粒子效果的（当然 60FPS 也能正常运行
 
 ## 完全新手？
 
