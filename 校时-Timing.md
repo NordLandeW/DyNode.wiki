@@ -48,7 +48,7 @@ trailing padding have not yet been made. "
 > (https://lame.sourceforge.io/tech-FAQ.txt)
 
 > FMOD doesn’t chop the start off .mp3 decodes, a format which has inherent latency in it.
-> ----brett, FMODCEO
+> ----brett, FMOD CEO
 
 更多针对此问题的 FMOD 社区讨论详见：https://qa.fmod.com/t/fmod-add-air-on-tracks/12073
 
