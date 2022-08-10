@@ -68,8 +68,22 @@ DyNode 提供从 Dynamaker 直接导入谱面的方式。
 
 ![哒哒☆ 恭喜你正确对齐节拍线了呢~](https://user-images.githubusercontent.com/31349569/183874896-c247e938-b8db-4afa-b95c-453a6d9027a4.png)
 
+### 其它需要注意的事项
+
+你可以使用 `Ctrl+S` 来保存 .dyn 格式的项目文件。项目文件将包含谱面所含有的所有基本信息与内容，因此无需特意导出谱面。第一次保存将会询问具体的保存位置，在此之后无需再次选择保存位置。
+
+你可以使用 `F8` 来启用自动保存功能。自动保存将会以 5 分钟为间隔自动保存谱面（启用自动保存功能至少需要手动保存一次）。默认关闭。
+
+你可以使用 `F5` 来导出 .xml 格式的谱面（效率较低），以用于导入游戏或 Dynamaker 中进行编辑（如果你有正确的 Bars Per Minute 设置）。
+
+如果你更改了音乐或图片文件的位置，则 DyNode 对文件的加载可能会出现错误。此时你可以使用 `F3/F4` 来手动加载音乐和图片文件。
+
+全部的功能可以查看 [快捷键](https://github.com/NagaseIori/DyNode/wiki/%E5%BF%AB%E6%8D%B7%E9%94%AE-Shortcuts) 页面。
+
+你也可以无需通过 Dynamaker 进行谱面的创建。此时你需要手动配置 Timing Points 与所有的谱面信息。如果你通过 osu! 或 osu!lazer 等编辑器对谱面进行校时并无需配合 Dynamaker 使用，则推荐使用这种方式来进行谱面编辑。详见 [校时](https://github.com/NagaseIori/DyNode/wiki/%E6%A0%A1%E6%97%B6-Timing#%E4%BB%8E-osu-file-%E4%B8%AD%E5%AF%BC%E5%85%A5-timing-points) 页面。
+
+如果你有更多的问题，可以查看 FAQ 页面。
+
 ## 完全新手？
-
-
 
 如果你从未涉猎过音游谱面编辑 / Dynamix 谱面编辑，则此处可以为你快速上手 DyNode 提供指引。
