@@ -80,6 +80,8 @@ DyNode 提供从 Dynamaker 直接导入谱面的方式。
 
 如果你更改了音乐或图片文件的位置，则 DyNode 对文件的加载可能会出现错误。此时你可以使用 <kbd>F3</kbd> / <kbd>F4</kbd> 来手动加载音乐和图片文件。
 
+如果比起蓝色你更喜欢粉色，你可以使用 <kbd>F9</kbd> 来切换主题。
+
 全部的功能可以查看 [快捷键](https://github.com/NagaseIori/DyNode/wiki/%E5%BF%AB%E6%8D%B7%E9%94%AE-Shortcuts) 页面。
 
 你也可以无需通过 Dynamaker 进行谱面的创建。此时你需要手动配置 Timing Points 与所有的谱面信息。如果你通过 osu! 或 osu!lazer 等编辑器对谱面进行校时并无需配合 Dynamaker 使用，则推荐使用这种方式来进行谱面编辑。详见 [校时](https://github.com/NagaseIori/DyNode/wiki/%E6%A0%A1%E6%97%B6-Timing#%E4%BB%8E-osu-file-%E4%B8%AD%E5%AF%BC%E5%85%A5-timing-points) 页面。
