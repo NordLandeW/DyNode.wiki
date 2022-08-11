@@ -30,6 +30,11 @@ Q: No English version?
 A: coming s∞n
 
 -----------
+Q: 有繁中嗎？
+
+A: coming s∞n
+
+-----------
 Q: 我的屏幕刷新率是 144+，为什么 DyNode 运行在 60 帧？
 
 A: 你可能开了 G-SYNC 等 VRR 技术。你可以在运行一次 DyNode 后，编辑程序目录下的 config.json，将其中 FPS 一项改为你想要的限制帧率。
