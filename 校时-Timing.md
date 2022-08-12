@@ -14,6 +14,36 @@ Timing Point 包括了一首曲目的 offset, BPM 与节拍等信息。
 
 编辑器中的纵向网格（节拍线）将以设定的 Timing 为基准。
 
+## 我该如何编辑 Timing Point ？
+
+### 添加 Timing Point
+
+DyNode 中添加 Timing Point 的方式共有三种。
+
+* 按 <kbd>Y</kbd> 来手动添加 Timing Point ，并依次输入 offset，BPM，节拍 三项信息便可直接添加一个 Timing Point。
+* 按 <kbd>T</kbd> 来复制时间上最末尾的 Timing Point 到你选定的 Note 上。这可能会方便谱面重拍位置的调整以及从 Dynamaker 中导入谱面的校时。
+* 按 <kbd>F10</kbd> 来从 .osu 中导入谱面所有的 Timing Point。这会覆盖掉之前的设置。
+
+### 删除 Timing Point
+
+在你想要删除 Timing Point 的时间点上放置一个 Note 并选中，按下 <kbd>Ctrl</kbd> + <kbd>Delete</kbd> 即可删除在该时间点上的一个 Note 。
+
+### 手动修改
+
+你可以直接编辑项目的 .dyn 文件。.dyn 文件以 JSON 形式直接存储 Timing Points 的信息，因此你可以直接对 .dyn 中包含的 Timing Points 信息进行编辑。
+
+```json
+{
+      "beatLength": 324.324324324324,
+      "meter": 4,
+      "time": 419
+}
+```
+
+上面是 Timing Point json 格式的一个样例，其中 `beatLength` 代表一拍的长度（以毫秒计），`meter` 代表节拍，`time` 代表 offset。
+
+从 `beatLength` 到 `BPM` 的换算以上方为例有：`1 / 324.324324324324 * 1000 * 60 = 185`
+
 ## 从 Osu File 中导入 Timing Points
 
 DyNode 支持从 [osu file format v14](https://osu.ppy.sh/wiki/zh/Client/File_formats/Osu_%28file_format%29) (.osu) 格式的文件中直接导入 Timing Points 信息。这意味着你可以使用 osu! 或 osu!lazer 提供的官方谱面编辑器进行校时。
