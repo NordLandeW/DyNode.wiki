@@ -72,3 +72,11 @@
 
 ![Fade side](https://user-images.githubusercontent.com/31349569/184547770-ef9add4d-0300-4a1e-89d1-dcd6af67d599.gif)
 
+### 切换侧面下落类型
+
+将编辑侧切换到左侧或右侧后，按下 <kbd>Ctrl</kbd> + <kbd>F</kbd> 来切换此侧面的下落类型。
+
+* MULTI: 可以放置 Note, Hold 与 Chain 三种类型的音符
+* MIXER: 可以放置 Chain 类型的音符，带有滑板
+
+目前的版本实际上对两种模式的音符放置都不带有严格限制。
