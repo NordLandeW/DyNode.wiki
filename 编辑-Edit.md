@@ -32,7 +32,7 @@
 
 ### 批量删除音符
 
-在选中音符后，按下 <kbd>Backspace</kbd> 或 <kbd>Esc</kbd> 即可。
+在选中音符后，按下 <kbd>Backspace</kbd> 或 <kbd>Delete</kbd> 即可。
 
 ### 复制音符
 
