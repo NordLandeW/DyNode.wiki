@@ -44,5 +44,9 @@
 
 在复制音符后，按下 <kbd>Ctrl</kbd> + <kbd>V</kbd> ，在适当的位置像放置普通音符那样放置复制音符即可。
 
+粘贴音符的时候，默认使用时间最早的音符当做选择的中心。如果你想更换这个中心（比如，你想以末尾的音符作为中心），用 <kbd>Ctrl</kbd> + <kbd>Left</kbd>/<kbd>Right</kbd> 来切换。
+
+可以用 <kbd>Esc</kbd> 来退出粘贴，也可以直接使用数字键切换模式。
+
 ![Paste](https://user-images.githubusercontent.com/31349569/184547335-9d6a2e4e-d2f1-4908-92d8-038683a371f4.gif)
 
