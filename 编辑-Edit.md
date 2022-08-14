@@ -48,5 +48,9 @@
 
 可以用 <kbd>Esc</kbd> 来退出粘贴，也可以直接使用数字键切换模式。
 
+可以用 <kbd>Up</kbd> 或 <kbd>鼠标右键</kbd> 来切换你想要粘贴到的位置。
+
+可以用 <kbd>Ctrl</kbd> + <kbd>1</kbd>/<kbd>2</kbd> 来批量转换你想粘贴的音符。
+
 ![Paste](https://user-images.githubusercontent.com/31349569/184547335-9d6a2e4e-d2f1-4908-92d8-038683a371f4.gif)
 
