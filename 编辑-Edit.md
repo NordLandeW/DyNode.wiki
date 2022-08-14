@@ -2,7 +2,9 @@
 
 本页面包含 DyNode 编辑的基本方式。
 
-## 放置音符
+## 音符
+
+### 放置音符
 
 1. 数字键 <kbd>1</kbd> ~ <kbd>3</kbd> 切换至你想放置的音符。
 2. 找到你想放置的位置，长按 Note 拖拽调整长度，松开放置。
@@ -12,13 +14,13 @@
 ![Drop_a_hold](https://user-images.githubusercontent.com/31349569/184546887-17f5d3d3-b9dc-4a36-a0b1-ab13a10130e2.gif)
 
 
-## 移动音符
+### 移动音符
 
 拖拽。
 
 ![Drag a note](https://user-images.githubusercontent.com/31349569/184546984-f9bae40d-f543-4544-ab07-1902c2a80dd3.gif)
 
-## 选中音符
+### 选中音符
 
 拖拽并框选。
 
@@ -26,21 +28,21 @@
 
 ![Multiselect](https://user-images.githubusercontent.com/31349569/184547121-032231e9-4c4a-4a7b-9cc1-b6c5c3e4e122.gif)
 
-### 批量移动音符
+#### 批量移动音符
 
 在选中音符后，拖拽即可。
 
-### 批量删除音符
+#### 批量删除音符
 
 在选中音符后，按下 <kbd>Backspace</kbd> 或 <kbd>Delete</kbd> 即可。
 
-### 复制音符
+#### 复制音符
 
 在选中音符后，按下 <kbd>Ctrl</kbd> + <kbd>C</kbd> ，右下角即会提示复制音符数量。
 
 ![Copy](https://user-images.githubusercontent.com/31349569/184547227-bbb12d78-0f0e-40b9-b0c2-77e69e3b8887.gif)
 
-### 粘贴音符
+#### 粘贴音符
 
 在复制音符后，按下 <kbd>Ctrl</kbd> + <kbd>V</kbd> ，在适当的位置像放置普通音符那样放置复制音符即可。
 
@@ -48,9 +50,25 @@
 
 可以用 <kbd>Esc</kbd> 来退出粘贴，也可以直接使用数字键切换模式。
 
-可以用 <kbd>Up</kbd> 或 <kbd>鼠标右键</kbd> 来切换你想要粘贴到的位置。
+可以用 <kbd>Up</kbd> 或 <kbd>鼠标右键</kbd> 来切换你想要粘贴到的下落面。
 
 可以用 <kbd>Ctrl</kbd> + <kbd>1</kbd>/<kbd>2</kbd> 来批量转换你想粘贴的音符。
 
 ![Paste](https://user-images.githubusercontent.com/31349569/184547335-9d6a2e4e-d2f1-4908-92d8-038683a371f4.gif)
+
+## 编辑侧
+
+### 切换编辑侧
+
+用 <kbd>Up</kbd> 或 <kbd>鼠标右键</kbd> 拖拽来切换编辑侧。
+
+亮起的判定线代表你正在编辑的侧面。
+
+![Switch side](https://user-images.githubusercontent.com/31349569/184547647-4e148234-543a-413e-bdcb-b0498ca618be.gif)
+
+### 透明化非编辑侧音符
+
+按下 <kbd>F</kbd> 即可隐去非编辑侧音符。
+
+![Fade side](https://user-images.githubusercontent.com/31349569/184547770-ef9add4d-0300-4a1e-89d1-dcd6af67d599.gif)
 
