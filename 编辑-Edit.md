@@ -18,4 +18,31 @@
 
 ![Drag a note](https://user-images.githubusercontent.com/31349569/184546984-f9bae40d-f543-4544-ab07-1902c2a80dd3.gif)
 
-## 复制音符
+## 选中音符
+
+拖拽并框选。
+
+你可以按住 <kbd>Ctrl</kbd> 键来多选音符或反选音符。
+
+![Multiselect](https://user-images.githubusercontent.com/31349569/184547121-032231e9-4c4a-4a7b-9cc1-b6c5c3e4e122.gif)
+
+### 批量移动音符
+
+在选中音符后，拖拽即可。
+
+### 批量删除音符
+
+在选中音符后，按下 <kbd>Backspace</kbd> 或 <kbd>Esc</kbd> 即可。
+
+### 复制音符
+
+在选中音符后，按下 <kbd>Ctrl</kbd> + <kbd>C</kbd> ，右下角即会提示复制音符数量。
+
+![Copy](https://user-images.githubusercontent.com/31349569/184547227-bbb12d78-0f0e-40b9-b0c2-77e69e3b8887.gif)
+
+### 粘贴音符
+
+在复制音符后，按下 <kbd>Ctrl</kbd> + <kbd>V</kbd> ，在适当的位置像放置普通音符那样放置复制音符即可。
+
+![Paste](https://user-images.githubusercontent.com/31349569/184547335-9d6a2e4e-d2f1-4908-92d8-038683a371f4.gif)
+
