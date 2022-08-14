@@ -36,6 +36,14 @@
 
 在选中音符后，按下 <kbd>Backspace</kbd> 或 <kbd>Delete</kbd> 即可。
 
+#### 批量调节音符宽度
+
+在选中音符后，按下 <kbd>Ctrl</kbd> 并使用鼠标滚轮来快速调节音符宽度，或使用 <kbd>Ctrl</kbd> + <kbd>V</kbd> 来快速粘贴_设置宽度_。
+
+#### 复制音符宽度
+
+在选中 **单个** 音符后，使用 <kbd>Ctrl</kbd> + <kbd>C</kbd> 来将此音符的宽度作为_设置宽度_。
+
 #### 复制音符
 
 在选中音符后，按下 <kbd>Ctrl</kbd> + <kbd>C</kbd> ，右下角即会提示复制音符数量。
@@ -55,6 +63,10 @@
 可以用 <kbd>Ctrl</kbd> + <kbd>1</kbd>/<kbd>2</kbd> 来批量转换你想粘贴的音符。
 
 ![Paste](https://user-images.githubusercontent.com/31349569/184547335-9d6a2e4e-d2f1-4908-92d8-038683a371f4.gif)
+
+### 撤销与还原
+
+使用 <kbd>Ctrl</kbd> + <kbd>Z</kbd>/<kbd>Y</kbd> 来撤销与还原。
 
 ## 编辑侧
 
