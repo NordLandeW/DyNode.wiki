@@ -10,6 +10,8 @@
 2. 找到你想放置的位置，长按 Note 拖拽调整长度，松开放置。
 3. 如果你放置的是 Hold，下一步继续选择 Hold 的尾端并点按放置。
 
+最后一次手动放置单个音符的宽度将作为下一次放置音符的 _设置宽度_ 。
+
 ![Drop a note](https://user-images.githubusercontent.com/31349569/184546816-cc813b1b-844b-4eef-a959-e69022702f50.gif)
 ![Drop_a_hold](https://user-images.githubusercontent.com/31349569/184546887-17f5d3d3-b9dc-4a36-a0b1-ab13a10130e2.gif)
 
