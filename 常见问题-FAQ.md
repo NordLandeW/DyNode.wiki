@@ -55,3 +55,10 @@ A: 编辑程序目录下的 config.json，将其中 autoupdate 一项改为 0。
 Q: 这是用什么东西/软件/引擎做的？
 
 A: Gamemaker.
+
+-----------
+Q: 为什么要制作 DyNode ？
+
+A:
+![0](https://user-images.githubusercontent.com/31349569/184602740-20c4f7f8-9d25-486f-94d8-422cbc625890.png)
+ 
