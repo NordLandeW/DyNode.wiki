@@ -51,8 +51,6 @@ DyNode 提供从 Dynamaker 直接导入谱面的方式。
 
 ### 将从 Dynamaker 中导入的谱面进行校时
 
-**注：DyNode 暂时无法处理 Dynamaker Modified 谱面中的变 BPM 信息。**
-
 校时在 DyNode 中是与 Dynamaker 中的 Bar 存在差异的概念。详见 Wiki 中的 [校时](https://github.com/NagaseIori/DyNode/wiki/%E6%A0%A1%E6%97%B6-Timing) 页面。
 
 若你不想了解原理，也不想制作变 BPM 谱面，并且已经在 Dynamaker 中将 Bars Per Minute 配置正确（它被配置为 Beats Per Minute 的 1/4 倍），则可以用以下向导进行简单的校时配置。
