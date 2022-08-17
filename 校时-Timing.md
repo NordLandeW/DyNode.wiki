@@ -14,7 +14,7 @@ Timing Point 包括了一首曲目的 offset, BPM 与节拍等信息。
 
 编辑器中的纵向网格（节拍线）将以设定的 Timing 为基准。
 
-## 我该如何编辑 Timing Point ？
+## 编辑 Timing
 
 ### 添加 Timing Point
 
