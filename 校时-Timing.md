@@ -46,6 +46,10 @@ DyNode 中添加 Timing Point 的方式共有三种。
 
 编辑完成后，你需要手动重新打开该项目的文件。详见 [文件格式](https://github.com/NagaseIori/DyNode/wiki/%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F-File-Formats#dyn) 页面。
 
+### 撤销/还原
+
+使用 <kbd>Ctrl</kbd> + <kbd>Z</kbd>/<kbd>Y</kbd> 来进行撤销与还原。
+
 ## 从 Osu File 中导入 Timing Points
 
 DyNode 支持从 [osu file format v14](https://osu.ppy.sh/wiki/zh/Client/File_formats/Osu_%28file_format%29) (.osu) 格式的文件中直接导入 Timing Points 信息。这意味着你可以使用 osu! 或 osu!lazer 提供的官方谱面编辑器进行校时。
