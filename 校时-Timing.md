@@ -94,4 +94,6 @@ trailing padding have not yet been made. "
 * 打开旧版本的谱面会出现警告。如果你已经添加了 64ms 的延迟，你可以根据指示将这 64ms 的延迟撤销。
 * 使用整体 Offset 调整。
 
+我们会在之后的版本中持续跟踪这个问题。
+
 若你对此问题有更多的看法或需要指出错误，欢迎提出 Issues 或在 Discussions 处进行讨论。
