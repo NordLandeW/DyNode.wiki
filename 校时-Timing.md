@@ -98,7 +98,7 @@ trailing padding have not yet been made. "
 以及，我们对旧的已经出现错误的延迟谱面也提供两种解决方案：
 
 * 打开旧版本（0.1.4.1及以前）的谱面会出现警告。如果你已经添加了 64ms 的延迟，你可以根据指示将这 64ms 的延迟撤销。
-* 使用整体 Offset 调整。
+* 使用 [全局时间偏移](https://github.com/NagaseIori/DyNode/wiki/%E7%BC%96%E8%BE%91-Edit#%E5%85%A8%E5%B1%80%E6%97%B6%E9%97%B4%E5%81%8F%E7%A7%BB) 手动调整。
 
 我们会在之后的版本中持续跟踪这个问题。
 
