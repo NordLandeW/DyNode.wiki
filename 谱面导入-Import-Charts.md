@@ -4,7 +4,7 @@
 
 ## 导入 .xml 谱面
 
-你可以使用 <kbd>F5</kbd> 来导入 .xml 谱面，或在创建项目时选择导入谱面文件。
+你可以使用 <kbd>F2</kbd> 来导入 .xml 谱面，或在创建项目时选择导入谱面文件。
 
 **当你使用 Dynamaker-modified 来导出谱面文件时，我们建议其以 Save for Dynamite 形式导出，或者选择不导入 BPM 数据。**
 
