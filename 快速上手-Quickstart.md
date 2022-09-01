@@ -38,7 +38,7 @@ DyNode 提供从 Dynamaker 直接导入谱面的方式。
 
 以此方式你至少需要的文件有：
 
-- 谱面的音乐文件。主流的音乐格式全部都可以使用（如 .mp3/.flac/.wav/.ogg/.mid 等），不同的格式与采样率在延迟上基本没有区别。_你可能会注意到同样音乐文件的 .mp3 与 .wav 格式存在可以注意到的延迟，这个问题理论上来说是由 .mp3 固有的以及 FMOD 本身导致的不可避免的问题。关于这个问题你可以在 [校时](https://github.com/NagaseIori/DyNode/wiki/%E6%A0%A1%E6%97%B6-Timing#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%90%8C%E4%B8%80%E6%AE%B5%E9%9F%B3%E4%B9%90mp3-%E7%9B%B8%E5%AF%B9-wav-%E6%A0%BC%E5%BC%8F%E5%AD%98%E5%9C%A8%E5%BE%88%E6%98%8E%E6%98%BE%E7%9A%84%E5%BB%B6%E8%BF%9F) 页面中看到更多内容。_
+- 谱面的音乐文件。主流的音乐格式全部都可以使用（如 .mp3/.flac/.wav/.ogg/.mid 等）。关于使用 .mp3 与 .wav 音乐文件的延迟问题，你可以在 [校时](https://github.com/NagaseIori/DyNode/wiki/%E6%A0%A1%E6%97%B6-Timing#%E4%B8%BA%E4%BB%80%E4%B9%88%E5%90%8C%E4%B8%80%E6%AE%B5%E9%9F%B3%E4%B9%90mp3-%E7%9B%B8%E5%AF%B9-wav-%E6%A0%BC%E5%BC%8F%E5%AD%98%E5%9C%A8%E5%BE%88%E6%98%8E%E6%98%BE%E7%9A%84%E5%BB%B6%E8%BF%9F) 页面中看到更多内容。_
 - 谱面的 .xml 文件（从 Dynamaker 中导出）。
 
 在音乐文件一栏中选择你的谱面音乐文件。在导入谱面文件中选择你的 .xml 文件。如果有需要，你也可以添加背景文件。**所有右侧的谱面配置都可以无视**。
