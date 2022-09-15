@@ -34,12 +34,12 @@ A: coming s∞n / 提 issue 反馈 😇
 -----------
 Q: No English version?
 
-A: coming s∞n
+A: coming s∞n in version 0.2.0
 
 -----------
 Q: 有繁中嗎？
 
-A: coming s∞n
+A: coming s∞n in version 0.2.0
 
 -----------
 Q: 我的屏幕刷新率是 144+，为什么 DyNode 运行在 60 帧？
