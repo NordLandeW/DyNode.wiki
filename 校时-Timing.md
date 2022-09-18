@@ -1,3 +1,5 @@
+**警告：所有的文档都已经迁移到 dyn-docs.iorinn.moe ，此 Wiki 的内容不会再被维护并可能已经过时。**
+
 # Timing
 
 本条目介绍有关 DyNode 中 Timing 与 Timing Points 等概念。
