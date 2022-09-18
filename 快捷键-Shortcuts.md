@@ -1,3 +1,5 @@
+**警告：所有的文档都已经迁移到 dyn-docs.iorinn.moe ，此 Wiki 的内容不会再被维护并可能已经过时。**
+
 # Shortcuts
 
 本页面包含了 DyNode 中所有的常用快捷键与操作方式。
